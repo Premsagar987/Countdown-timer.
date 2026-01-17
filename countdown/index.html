@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⏳ Countdown Timer</h1>
+
+    <div class="inputs">
+        <input type="date" id="date">
+        <input type="time" id="time">
+    </div>
+
+    <button id="toggleBtn" onclick="toggleCountdown()">Start Countdown</button>
+
+
+    <div id="result" class="result">Set Date & Time</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+<audio id="alarmSound">
+    <source src="ringtone-030-437513.mp3" type="audio/mpeg">
+</audio>
+</html>
